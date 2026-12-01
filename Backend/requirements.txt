@@ -1,0 +1,10 @@
+Flask
+Flask-Cors
+mysql-connector-python
+python-dotenv
+gunicorn
+requests
+tldextract
+scikit-learn
+joblib
+pandas

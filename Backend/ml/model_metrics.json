@@ -1,0 +1,67 @@
+{
+    "model_version": "3.0",
+    "threshold": 0.672452,
+    "target_false_positive_rate": 0.03,
+    "validation": {
+        "threshold": 0.672452,
+        "accuracy": 0.864121,
+        "precision": 0.952134,
+        "recall": 0.7339,
+        "f1_score": 0.828893,
+        "specificity": 0.970001,
+        "false_positive_rate": 0.029999,
+        "confusion_matrix": [
+            [
+                62891,
+                1945
+            ],
+            [
+                14028,
+                38689
+            ]
+        ],
+        "true_negative": 62891,
+        "false_positive": 1945,
+        "false_negative": 14028,
+        "true_positive": 38689,
+        "samples": 117553
+    },
+    "test": {
+        "threshold": 0.672452,
+        "accuracy": 0.865075,
+        "precision": 0.953,
+        "recall": 0.735403,
+        "f1_score": 0.83018,
+        "specificity": 0.97051,
+        "false_positive_rate": 0.02949,
+        "confusion_matrix": [
+            [
+                62924,
+                1912
+            ],
+            [
+                13949,
+                38769
+            ]
+        ],
+        "true_negative": 62924,
+        "false_positive": 1912,
+        "false_negative": 13949,
+        "true_positive": 38769,
+        "samples": 117554
+    },
+    "validation_threshold_selection": {
+        "threshold": 0.672452,
+        "validation_false_positive_rate": 0.029999,
+        "validation_recall": 0.7339
+    },
+    "training_samples": 548582,
+    "validation_samples": 117553,
+    "test_samples": 117554,
+    "total_samples": 783689,
+    "class_mapping": {
+        "0": "benign_or_legitimate",
+        "1": "malicious"
+    },
+    "generated_at_utc": "2026-12-01T13:45:22.658536+00:00"
+}
