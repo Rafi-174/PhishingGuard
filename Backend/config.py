@@ -37,11 +37,14 @@ if DB_HOST != "localhost" and DB_HOST != "127.0.0.1":
 
 # FRONTEND CORS CONFIGURATION
 
+
+# FRONTEND CORS CONFIGURATION
+
 FRONTEND_ORIGINS = [
     origin.strip().rstrip("/")
     for origin in os.getenv(
         "FRONTEND_ORIGINS",
-        "https://spectacular-pasca-84290e.netlify.app,http://127.0.0.1:5500,http://localhost:5500"
+        "https://fastidious-dasik-9018c8.netlify.app,http://127.0.0.1:5500,http://localhost:5500"
     ).split(",")
     if origin.strip()
 ]
