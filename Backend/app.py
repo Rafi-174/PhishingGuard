@@ -5,7 +5,7 @@ import hashlib
 import secrets
 from datetime import datetime, timedelta
 from functools import wraps
-
+from flask_cors import CORS
 import requests
 import mysql.connector
 
